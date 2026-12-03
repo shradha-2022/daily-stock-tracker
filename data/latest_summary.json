@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-01 22:54:07",
+  "last_updated": "2026-12-03 04:01:38",
   "stocks": [
     {
       "symbol": "RELIANCE.NS",
       "name": "Reliance Industries",
-      "price": 1369.1,
-      "prev_close": 1383.4,
-      "change": -14.3,
-      "change_pct": -1.03,
-      "date": "2026-12-01",
-      "time": "22:54:07"
+      "price": 1356.3,
+      "prev_close": 1349.1,
+      "change": 7.2,
+      "change_pct": 0.53,
+      "date": "2026-12-03",
+      "time": "04:01:37"
     },
     {
       "symbol": "TCS.NS",
       "name": "TCS",
-      "price": 2625.1,
-      "prev_close": 2600.2,
-      "change": 24.9,
-      "change_pct": 0.96,
-      "date": "2026-12-01",
-      "time": "22:54:07"
+      "price": 2534.1,
+      "prev_close": 2522.3,
+      "change": 11.8,
+      "change_pct": 0.47,
+      "date": "2026-12-03",
+      "time": "04:01:37"
     },
     {
       "symbol": "INFY.NS",
       "name": "Infosys",
-      "price": 1176.7,
-      "prev_close": 1184.4,
-      "change": -7.7,
-      "change_pct": -0.65,
-      "date": "2026-12-01",
-      "time": "22:54:07"
+      "price": 1165.9,
+      "prev_close": 1156.0,
+      "change": 9.9,
+      "change_pct": 0.86,
+      "date": "2026-12-03",
+      "time": "04:01:38"
     },
     {
       "symbol": "WIPRO.NS",
       "name": "Wipro",
-      "price": 195.68,
-      "prev_close": 193.56,
-      "change": 2.12,
-      "change_pct": 1.1,
-      "date": "2026-12-01",
-      "time": "22:54:07"
+      "price": 192.15,
+      "prev_close": 193.02,
+      "change": -0.87,
+      "change_pct": -0.45,
+      "date": "2026-12-03",
+      "time": "04:01:38"
     },
     {
       "symbol": "HDFCBANK.NS",
       "name": "HDFC Bank",
-      "price": 868.05,
-      "prev_close": 874.3,
-      "change": -6.25,
-      "change_pct": -0.71,
-      "date": "2026-12-01",
-      "time": "22:54:07"
+      "price": 869.95,
+      "prev_close": 858.15,
+      "change": 11.8,
+      "change_pct": 1.38,
+      "date": "2026-12-03",
+      "time": "04:01:38"
     }
   ]
 }

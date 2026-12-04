@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-03 04:01:38",
+  "last_updated": "2026-12-04 05:23:55",
   "stocks": [
     {
       "symbol": "RELIANCE.NS",
       "name": "Reliance Industries",
-      "price": 1356.3,
-      "prev_close": 1349.1,
-      "change": 7.2,
-      "change_pct": 0.53,
-      "date": "2026-12-03",
-      "time": "04:01:37"
+      "price": 1337.0,
+      "prev_close": 1335.7,
+      "change": 1.3,
+      "change_pct": 0.1,
+      "date": "2026-12-04",
+      "time": "05:23:55"
     },
     {
       "symbol": "TCS.NS",
       "name": "TCS",
-      "price": 2534.1,
-      "prev_close": 2522.3,
-      "change": 11.8,
-      "change_pct": 0.47,
-      "date": "2026-12-03",
-      "time": "04:01:37"
+      "price": 2532.7,
+      "prev_close": 2500.0,
+      "change": 32.7,
+      "change_pct": 1.31,
+      "date": "2026-12-04",
+      "time": "05:23:55"
     },
     {
       "symbol": "INFY.NS",
       "name": "Infosys",
-      "price": 1165.9,
-      "prev_close": 1156.0,
-      "change": 9.9,
-      "change_pct": 0.86,
-      "date": "2026-12-03",
-      "time": "04:01:38"
+      "price": 1165.6,
+      "prev_close": 1151.8,
+      "change": 13.8,
+      "change_pct": 1.2,
+      "date": "2026-12-04",
+      "time": "05:23:55"
     },
     {
       "symbol": "WIPRO.NS",
       "name": "Wipro",
-      "price": 192.15,
-      "prev_close": 193.02,
-      "change": -0.87,
-      "change_pct": -0.45,
-      "date": "2026-12-03",
-      "time": "04:01:38"
+      "price": 192.25,
+      "prev_close": 190.55,
+      "change": 1.7,
+      "change_pct": 0.89,
+      "date": "2026-12-04",
+      "time": "05:23:55"
     },
     {
       "symbol": "HDFCBANK.NS",
       "name": "HDFC Bank",
-      "price": 869.95,
-      "prev_close": 858.15,
-      "change": 11.8,
-      "change_pct": 1.38,
-      "date": "2026-12-03",
-      "time": "04:01:38"
+      "price": 867.1,
+      "prev_close": 862.0,
+      "change": 5.1,
+      "change_pct": 0.59,
+      "date": "2026-12-04",
+      "time": "05:23:55"
     }
   ]
 }

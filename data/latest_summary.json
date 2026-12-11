@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-10 19:56:10",
+  "last_updated": "2026-12-11 21:07:18",
   "stocks": [
     {
       "symbol": "RELIANCE.NS",
       "name": "Reliance Industries",
-      "price": 1278.8,
-      "prev_close": 1324.9,
-      "change": -46.1,
-      "change_pct": -3.48,
-      "date": "2026-12-10",
-      "time": "19:56:10"
+      "price": 1284.7,
+      "prev_close": 1278.8,
+      "change": 5.9,
+      "change_pct": 0.46,
+      "date": "2026-12-11",
+      "time": "21:07:18"
     },
     {
       "symbol": "TCS.NS",
       "name": "TCS",
-      "price": 2670.1,
-      "prev_close": 2693.0,
-      "change": -22.9,
-      "change_pct": -0.85,
-      "date": "2026-12-10",
-      "time": "19:56:10"
+      "price": 2646.6,
+      "prev_close": 2670.1,
+      "change": -23.5,
+      "change_pct": -0.88,
+      "date": "2026-12-11",
+      "time": "21:07:18"
     },
     {
       "symbol": "INFY.NS",
       "name": "Infosys",
-      "price": 1228.0,
-      "prev_close": 1252.8,
-      "change": -24.8,
-      "change_pct": -1.98,
-      "date": "2026-12-10",
-      "time": "19:56:10"
+      "price": 1204.0,
+      "prev_close": 1228.0,
+      "change": -24.0,
+      "change_pct": -1.95,
+      "date": "2026-12-11",
+      "time": "21:07:18"
     },
     {
       "symbol": "WIPRO.NS",
       "name": "Wipro",
-      "price": 200.03,
-      "prev_close": 204.29,
-      "change": -4.26,
-      "change_pct": -2.09,
-      "date": "2026-12-10",
-      "time": "19:56:10"
+      "price": 197.74,
+      "prev_close": 200.03,
+      "change": -2.29,
+      "change_pct": -1.14,
+      "date": "2026-12-11",
+      "time": "21:07:18"
     },
     {
       "symbol": "HDFCBANK.NS",
       "name": "HDFC Bank",
-      "price": 854.0,
-      "prev_close": 866.5,
-      "change": -12.5,
-      "change_pct": -1.44,
-      "date": "2026-12-10",
-      "time": "19:56:10"
+      "price": 867.65,
+      "prev_close": 854.0,
+      "change": 13.65,
+      "change_pct": 1.6,
+      "date": "2026-12-11",
+      "time": "21:07:18"
     }
   ]
 }

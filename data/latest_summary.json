@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-14 21:17:26",
+  "last_updated": "2026-12-16 00:34:14",
   "stocks": [
     {
       "symbol": "RELIANCE.NS",
       "name": "Reliance Industries",
-      "price": 1283.7,
-      "prev_close": 1284.7,
-      "change": -1.0,
-      "change_pct": -0.08,
-      "date": "2026-12-14",
-      "time": "21:17:26"
+      "price": 1271.0,
+      "prev_close": 1283.7,
+      "change": -12.7,
+      "change_pct": -0.99,
+      "date": "2026-12-16",
+      "time": "00:34:13"
     },
     {
       "symbol": "TCS.NS",
       "name": "TCS",
-      "price": 2614.5,
-      "prev_close": 2646.6,
-      "change": -32.1,
-      "change_pct": -1.21,
-      "date": "2026-12-14",
-      "time": "21:17:26"
+      "price": 2630.0,
+      "prev_close": 2614.5,
+      "change": 15.5,
+      "change_pct": 0.59,
+      "date": "2026-12-16",
+      "time": "00:34:13"
     },
     {
       "symbol": "INFY.NS",
       "name": "Infosys",
-      "price": 1189.2,
-      "prev_close": 1204.0,
-      "change": -14.8,
-      "change_pct": -1.23,
-      "date": "2026-12-14",
-      "time": "21:17:26"
+      "price": 1164.1,
+      "prev_close": 1189.2,
+      "change": -25.1,
+      "change_pct": -2.11,
+      "date": "2026-12-16",
+      "time": "00:34:14"
     },
     {
       "symbol": "WIPRO.NS",
       "name": "Wipro",
-      "price": 196.2,
-      "prev_close": 197.74,
-      "change": -1.54,
-      "change_pct": -0.78,
-      "date": "2026-12-14",
-      "time": "21:17:26"
+      "price": 194.19,
+      "prev_close": 196.2,
+      "change": -2.01,
+      "change_pct": -1.02,
+      "date": "2026-12-16",
+      "time": "00:34:14"
     },
     {
       "symbol": "HDFCBANK.NS",
       "name": "HDFC Bank",
-      "price": 875.0,
-      "prev_close": 867.65,
-      "change": 7.35,
-      "change_pct": 0.85,
-      "date": "2026-12-14",
-      "time": "21:17:26"
+      "price": 874.2,
+      "prev_close": 875.0,
+      "change": -0.8,
+      "change_pct": -0.09,
+      "date": "2026-12-16",
+      "time": "00:34:14"
     }
   ]
 }

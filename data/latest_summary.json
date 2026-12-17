@@ -1,55 +1,55 @@
 {
-  "last_updated": "2026-12-16 15:30:07",
+  "last_updated": "2026-12-17 11:06:26",
   "stocks": [
     {
       "symbol": "RELIANCE.NS",
       "name": "Reliance Industries",
-      "price": 1240.0,
-      "prev_close": 1271.0,
-      "change": -31.0,
-      "change_pct": -2.44,
-      "date": "2026-12-16",
-      "time": "15:30:07"
+      "price": 1244.0,
+      "prev_close": 1240.0,
+      "change": 4.0,
+      "change_pct": 0.32,
+      "date": "2026-12-17",
+      "time": "11:06:25"
     },
     {
       "symbol": "TCS.NS",
       "name": "TCS",
-      "price": 2562.1,
-      "prev_close": 2630.0,
-      "change": -67.9,
-      "change_pct": -2.58,
-      "date": "2026-12-16",
-      "time": "15:30:07"
+      "price": 2495.0,
+      "prev_close": 2562.1,
+      "change": -67.1,
+      "change_pct": -2.62,
+      "date": "2026-12-17",
+      "time": "11:06:25"
     },
     {
       "symbol": "INFY.NS",
       "name": "Infosys",
-      "price": 1127.8,
-      "prev_close": 1164.1,
-      "change": -36.3,
-      "change_pct": -3.12,
-      "date": "2026-12-16",
-      "time": "15:30:07"
+      "price": 1095.2,
+      "prev_close": 1127.8,
+      "change": -32.6,
+      "change_pct": -2.89,
+      "date": "2026-12-17",
+      "time": "11:06:25"
     },
     {
       "symbol": "WIPRO.NS",
       "name": "Wipro",
-      "price": 188.67,
-      "prev_close": 194.19,
-      "change": -5.52,
-      "change_pct": -2.84,
-      "date": "2026-12-16",
-      "time": "15:30:07"
+      "price": 187.7,
+      "prev_close": 188.67,
+      "change": -0.97,
+      "change_pct": -0.51,
+      "date": "2026-12-17",
+      "time": "11:06:26"
     },
     {
       "symbol": "HDFCBANK.NS",
       "name": "HDFC Bank",
-      "price": 879.0,
-      "prev_close": 874.2,
-      "change": 4.8,
-      "change_pct": 0.55,
-      "date": "2026-12-16",
-      "time": "15:30:07"
+      "price": 877.5,
+      "prev_close": 879.0,
+      "change": -1.5,
+      "change_pct": -0.17,
+      "date": "2026-12-17",
+      "time": "11:06:26"
     }
   ]
 }

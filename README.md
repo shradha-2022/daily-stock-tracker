@@ -2,14 +2,14 @@
 
 Auto-updated every weekday via GitHub Actions.
 
-**Last Updated:** 2026-12-23 11:40:49 IST
+**Last Updated:** 2026-12-24 11:45:57 IST
 
 ## Today's Prices & Signals
 
 | Stock | Price | Change % | Signal |
 |-------|-------|----------|--------|
-| Reliance Industries | ₹1235.0 | +0.00% | ⚪ HOLD |
-| TCS | ₹2500.0 | -1.30% | 🟠 SELL |
-| Infosys | ₹1106.0 | -1.08% | 🟠 SELL |
-| Wipro | ₹187.06 | -1.21% | 🟠 SELL |
-| HDFC Bank | ₹865.0 | +0.03% | ⚪ HOLD |
+| Reliance Industries | ₹1228.8 | -0.50% | 🟠 SELL |
+| TCS | ₹2474.9 | -1.00% | 🟠 SELL |
+| Infosys | ₹1083.5 | -2.03% | 🔴 STRONG SELL |
+| Wipro | ₹182.13 | -2.64% | 🔴 STRONG SELL |
+| HDFC Bank | ₹859.8 | -0.60% | 🟠 SELL |

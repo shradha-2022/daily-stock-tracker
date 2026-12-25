@@ -2,7 +2,7 @@
 
 Auto-updated every weekday via GitHub Actions.
 
-**Last Updated:** 2026-12-24 11:45:57 IST
+**Last Updated:** 2026-12-25 11:40:31 IST
 
 ## Today's Prices & Signals
 
